@@ -1,3 +1,3 @@
-I build backend services and AI tools, mostly in Python. Right now I'm building an AI chess coach that reviews my Chess.com games with Claude and tells me what to work on.
+I build backend services and AI tools, mostly in Python and Java. Right now I'm focused on AI features you can check: answers that point to their source, and tests that show how often they're right.
 
-Looking for new-grad backend and AI engineering roles in 2027 · [LinkedIn](…) · [Email](…)
+Looking for new-grad backend and AI engineering roles from September 2027, in Montreal or remote · [LinkedIn](https://www.linkedin.com/in/matthew-hurley-743514226)
